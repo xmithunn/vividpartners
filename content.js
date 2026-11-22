@@ -23,7 +23,7 @@ Athena, a Business Management and Automation Venture, Is in Development at Vivid
 
 ## Our focus
 
-Vivid Partners is an independent advisory firm based in Toronto. We partner with high-calibre businesses across industries, delivering strategic counsel, commercial insight and operational execution that create lasting enterprise value.
+Vivid Partners is an independent advisory firm based in Toronto. We partner with high-calibre businesses across industries, delivering strategic counsel, commercial insight and operational execution that create lasting enterprise value.
 
 Strategic Advisory
 
@@ -97,7 +97,7 @@ Business owners, management teams and advisers can reach our team directly.
     markdown: `---
 title: Businesses & Partnerships | Vivid Partners
 url: https://www.vividpartners.ca/portfolio
-description: Ventures developed and operated by Vivid Partners, including Vivid Agency and Athena, alongside businesses the firm supports through strategic and operational advisory, such as Sales Talent Group.
+description: Ventures developed and operated by Vivid Partners, including Vivid Agency and Athena, alongside businesses the firm supports through strategic and operational advisory, such as Sales Talent Group and Elevate Science.
 ---
 
 Portfolio
@@ -110,8 +110,6 @@ A selection of ventures developed and operated by Vivid Partners, alongside busi
 
 A consulting firm focused on client acquisition, commercial growth strategy and business infrastructure.
 
-[vividagency.ca](https://www.vividagency.ca)
-
 - **Sector:** Consulting
 - **Relationship:** Operating venture
 
@@ -119,9 +117,14 @@ A consulting firm focused on client acquisition, commercial growth strategy and 
 
 A Canadian sales recruitment firm supported through commercial advisory, market positioning, service development and operational systems.
 
-[salestalentgroup.ca](https://salestalentgroup.ca)
-
 - **Sector:** Recruitment
+- **Relationship:** Advisory relationship
+
+## Elevate Science
+
+A research peptide supplier serving laboratories, supported through strategic and commercial advisory.
+
+- **Sector:** Life Sciences
 - **Relationship:** Advisory relationship
 
 ## Athena
@@ -273,6 +276,8 @@ Recruitment
 
 Technology
 
+Life Sciences
+
 ## Thinking about what comes next for your business?
 
 Reach our team directly for an early conversation.
@@ -305,7 +310,7 @@ Beyond our existing ventures and advisory relationships, Vivid Partners intends 
 - **Founded:** 2024
 - **Based in:** Toronto, Ontario
 - **Ventures:** Vivid Agency and Athena
-- **Advisory relationship:** Sales Talent Group
+- **Advisory relationships:** STG and Elevate Science
 
 ## Leadership
 
@@ -974,7 +979,7 @@ Nothing on the Site is an offer to sell, or a solicitation of an offer to buy, a
 
 ## 6. Limitation of Liability
 
-TO THE MAXIMUM EXTENT PERMITTED BY LAW: (A) VIVID PARTNERS AND ITS SUPPLIERS WILL NOT BE LIABLE FOR ANY LOST PROFITS, LOST DATA, COSTS OF SUBSTITUTE PRODUCTS, OR ANY INDIRECT, CONSEQUENTIAL, INCIDENTAL, SPECIAL, EXEMPLARY, OR PUNITIVE DAMAGES ARISING FROM OR RELATED TO THESE TERMS OR YOUR USE OF (OR INABILITY TO USE) THE SITE; AND (B) OUR TOTAL LIABILITY TO YOU FOR ANY CLAIM ARISING UNDER THESE TERMS IS CAPPED AT $50 CAD. THE EXISTENCE OF MULTIPLE CLAIMS DOES NOT INCREASE THIS CAP.
+TO THE MAXIMUM EXTENT PERMITTED BY LAW: (A) VIVID PARTNERS AND ITS SUPPLIERS WILL NOT BE LIABLE FOR ANY LOST PROFITS, LOST DATA, COSTS OF SUBSTITUTE PRODUCTS, OR ANY INDIRECT, CONSEQUENTIAL, INCIDENTAL, SPECIAL, EXEMPLARY, OR PUNITIVE DAMAGES ARISING FROM OR RELATED TO THESE TERMS OR YOUR USE OF (OR INABILITY TO USE) THE SITE; AND (B) OUR TOTAL LIABILITY TO YOU FOR ANY CLAIM ARISING UNDER THESE TERMS IS CAPPED AT $50 CAD. THE EXISTENCE OF MULTIPLE CLAIMS DOES NOT INCREASE THIS CAP.
 
 ## 7. Term and Termination
 
