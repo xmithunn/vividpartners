@@ -919,8 +919,6 @@ If you have questions about our practices or if you would like to exercise any p
 
 - **Email:** [info@vividpartners.ca](mailto:info@vividpartners.ca)
 - **Mail:** Vivid Partners, 150 King St W, Suite 3500, Toronto, ON M5K 1K7
-
-Adapted from a template prepared and made publicly available by General Legal, PC (“General Legal”). The template is provided for general reference purposes only and does not constitute legal advice. General Legal has not reviewed, and takes no position on, any modifications made to this document.
 `,
   },
   "/terms": {
@@ -1002,8 +1000,6 @@ These Terms remain in effect while you use the Site. We may suspend or terminate
 **8.7 Copyright and Trademarks.** Copyright © 2026 Vivid Partners. All rights reserved. All trademarks, logos, and service marks displayed on the Site are owned by Vivid Partners or third parties. You may not use any of them without prior written consent from the owner.
 
 **8.8 Contact Information.** Vivid Partners, 150 King St W, Suite 3500, Toronto, ON M5K 1K7. Email: [info@vividpartners.ca](mailto:info@vividpartners.ca).
-
-Adapted from a template prepared and made publicly available by General Legal, PC (“General Legal”). The template is provided for general reference purposes only and does not constitute legal advice. General Legal has not reviewed, and takes no position on, any modifications made to this document.
 `,
   },
 };
